@@ -4,7 +4,7 @@ public class Staticmethods {
 
 	public static void main(String[] args) {
 		Staticmethods.disp();
-		Staticmethods.data(23);
+		data(23);
 	}
 	public static void disp() {
 		System.out.println("DISPLAYING");
